@@ -1,6 +1,7 @@
 import os
+# Kruskal: sort edges by weight, union-find with path halving + union by size
 def main():
-    f=os.listdir('/input')[0]
+    f=sorted(os.listdir('/input'))[0]
     d=open('/input/'+f,'rb').read()
     try:
         import json
